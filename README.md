@@ -1,6 +1,6 @@
-# p6m7g8-actions/next-deploy
+# p6m7g8-actions/p6-next-deploy
 
-- [p6m7g8-actions/next-deploy](#p6m7g8-actionsnext-deploy)
+- [p6m7g8-actions/p6-next-deploy](#p6m7g8-actionsp6-next-deploy)
   - [Usage](#usage)
 
 ## Usage
